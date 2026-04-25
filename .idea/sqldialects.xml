@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/sql/queries/feed_follows.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/sql/queries/feeds.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/sql/queries/posts.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/sql/queries/users.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/sql/schema/01_user_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/sql/schema/02_feeds_table.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/sql/schema/03_feed_follows_table.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/sql/schema/04_last_fetched_at_column.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/sql/schema/05_posts_table.sql" dialect="PostgreSQL" />
+    <file url="PROJECT" dialect="PostgreSQL" />
+  </component>
+</project>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/sql/queries/feed_follows.sql" value="d4c74095-2f38-439f-977a-2bfbe21c401d" />
+    <file url="file://$PROJECT_DIR$/sql/queries/feeds.sql" value="d4c74095-2f38-439f-977a-2bfbe21c401d" />
+    <file url="file://$PROJECT_DIR$/sql/queries/posts.sql" value="d4c74095-2f38-439f-977a-2bfbe21c401d" />
+    <file url="file://$PROJECT_DIR$/sql/queries/users.sql" value="d4c74095-2f38-439f-977a-2bfbe21c401d" />
+    <file url="file://$PROJECT_DIR$/sql/schema/02_feeds_table.sql" value="d4c74095-2f38-439f-977a-2bfbe21c401d" />
+    <file url="file://$PROJECT_DIR$/sql/schema/03_feed_follows_table.sql" value="d4c74095-2f38-439f-977a-2bfbe21c401d" />
+    <file url="file://$PROJECT_DIR$/sql/schema/04_last_fetched_at_column.sql" value="d4c74095-2f38-439f-977a-2bfbe21c401d" />
+    <file url="file://$PROJECT_DIR$/sql/schema/05_posts_table.sql" value="d4c74095-2f38-439f-977a-2bfbe21c401d" />
+  </component>
+</project>
